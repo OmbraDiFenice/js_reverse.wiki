@@ -1,4 +1,3 @@
-## Client side
 To be able to use the reverse functionality on the client side, some javascript code is generated and imported in your pages. Once you've done this, you will be able to get the urls you defined in any of your urls.py file through their name.
 
 The generated js code consists in a gloabl object, by default named `Url`, which provides the `reverse()` method. Let's say you have this situation:
