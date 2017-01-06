@@ -11,14 +11,16 @@ urlpatterns = [
     url(r'^ns_app/', include('ns_app.urls', namespace='nsapp')),
     ...
 ]
-------------------------------------------------
+```
+```python
 # someapp urls.py
 urlpatterns = [
     ...
     url(r'^details/(\d+)/(?<section>.+)/$', views.details, name='details'),
     ...
 ]
-------------------------------------------------
+```
+```python
 # ns_app urls.py
 urlpatterns = [
     ...
