@@ -1,4 +1,9 @@
-<ul style="list-style-type:none">
+<style>
+ul {
+	list-style-type: none;
+}
+</style>
+<ul>
     <li><a href="https://github.com/OmbraDiFenice/js_reverse/wiki">Home</a></li>
     <li><a href="https://github.com/OmbraDiFenice/js_reverse/wiki/Foreword">Foreword</a></li>
     <li><a href="https://github.com/OmbraDiFenice/js_reverse/wiki/Installation">Installation</a></li>
