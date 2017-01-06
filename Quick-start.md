@@ -1,4 +1,4 @@
-Just some bits of raw code to get you the idea of the usage. The same code will be used in the next examples. Read on for the details.
+Just some bits of raw code for the impatients to get you the idea of the usage. The same code will be used in the next examples. Read on for the details.
 ```python
 # root urls.py
 urlpatterns = [
