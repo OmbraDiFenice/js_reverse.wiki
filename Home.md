@@ -1,5 +1,4 @@
 <dl>
-    <dt><a href="https://github.com/OmbraDiFenice/js_reverse/wiki">Home</a></dt>
     <dt><a href="https://github.com/OmbraDiFenice/js_reverse/wiki/Foreword">Foreword</a></dt>
     <dt><a href="https://github.com/OmbraDiFenice/js_reverse/wiki/Installation">Installation</a></dt>
     <dt><a href="https://github.com/OmbraDiFenice/js_reverse/wiki/Quick-start">Quick start</a></dt>
