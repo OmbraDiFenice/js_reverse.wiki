@@ -1,11 +1,11 @@
-On the serevr you have 2 ways to use this app:
+On the server side you have 2 ways to use this app:
 
 1. Through the provided custom template tag
 2. Generating a static javascript file and include that file in your pages
 
 ## Method 1: template tag
 This app defines the `{% js_revese %}` custom template tag. When included, it outputs the required javascript code to use.
-As stated above, this method is a bit computationally expensive for large projects, as the entire url tree is walked recursively _every time_ the template is rendered. This method is useful in development, when you might not know completely which views you're going to need in your html. For a faster solution use the method 2 below.
+As stated [above](https://github.com/OmbraDiFenice/js_reverse/wiki/Server-side#method-1-template-tag), this method is a bit computationally expensive for large projects, as the entire url tree is walked recursively _every time_ the template is rendered. This method is useful in development, when you might not know completely which views you're going to need in your html. For a faster solution use the [method 2](https://github.com/OmbraDiFenice/js_reverse/wiki/Server-side#method-2-generated-static-file) below.
 
 The usage is very simple; in your template first load the tag and then use it:
 ```html
@@ -17,7 +17,7 @@ The usage is very simple; in your template first load the tag and then use it:
 ...
 </head>
 <body>
-    <script> /* some client-side code that calls Url.reverse() as described above */ </script>
+    <script> /* some client-side code that calls Url.reverse() as described in the client side usage section */ </script>
 </body>
 ...
 ```
