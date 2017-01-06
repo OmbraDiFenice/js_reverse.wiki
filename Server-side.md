@@ -62,7 +62,7 @@ You can't include all views that don't have a namespace, i.e. you __cannot__ do 
 
 ## Method 2: generated static file
 This method is the same I found in various other app like this. You use the included django-admin command `js_reverse_dump` to create a plain old javascript file which can then be included in your html as usual.
-As stated above, this method will yeld faster server-side execution because the (recursive) python function that builds the url name-pattern dictionary will run only once (when you issue the command) as opposed to the method 1, where the same function is fired _every time_ a template that include the `{% js_reverse %}` tag is rendered. Therefore, this method is preferred in production, when all the links are final, while the former is very useful in development, where you are still building the functionality, might don't know exactly which links you're going to need and don't want to bother about incomplete javascript reversing.
+As stated [above](https://github.com/OmbraDiFenice/js_reverse/wiki/Server-side#method-1-template-tag), this method will yeld faster server-side execution because the (recursive) python function that builds the url name-pattern dictionary will run only once (when you issue the command) as opposed to the method 1, where the same function is fired _every time_ a template that include the `{% js_reverse %}` tag is rendered. Therefore, this method is preferred in production, when all the links are final, while the former is very useful in development, where you are still building the functionality, might don't know exactly which links you're going to need and don't want to bother about incomplete javascript reversing.
 
 To generate the file issue this command, from your project root:
 ```sh
@@ -90,7 +90,7 @@ the specified view names
                         Space separated list of view names (with namespaces)
                         to include in the generated script. (default: "*")
 ```
-Note that if  you specify some values in your project `settings.py` file that affect the defaults (see below), those values will be displayed in the help as well.
+Note that if  you specify some values in your project `settings.py` file that affect the defaults (see [Settings](https://github.com/OmbraDiFenice/js_reverse/wiki/Settings)), those values will be displayed in the help as well.
 
 Some more words about these options, in order of relevance:
 * The `--viewname` option allow you to give one or more view names which will be available in the generated script. It works exactly as the arguments given to the template tag, meaning it will accept namespaced names and the wildcard.
