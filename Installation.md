@@ -9,7 +9,7 @@ Neverthless, if you have some _simple_ modifications that can make this more wid
 # Installation
 To install this app just copy it over in your project, e.g. cloning it directly inside your project root directory:
 ```sh
-~/myproject $ git clone ...
+~/myproject $ git clone https://github.com/OmbraDiFenice/js_reverse.git
 ```
 and then add it to your project INSTALLED_APPS:
 ```python
