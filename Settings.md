@@ -5,7 +5,7 @@ JS_REVERSE = {
     'JS_OBJECT_NAME': 'Url',
 }
 ```
-Since the aim is to reduce the name clashes, the options are provided as a dictionary of the single `JS_REVERSE` variable. The very root variable name here, `JS_REVERSE`, is just the uppercased value of the name property in the `js_reverse.apps.JsReverseConfig` AppConfig class. This makes it less likely that you have any other variable with the same name in the global scope of your project `settings.py`.
+Since the aim is to reduce the name clashes, the options are provided as a dictionary of the single `JS_REVERSE` variable. The very root variable name here, `JS_REVERSE`, is just the uppercased value of the `name` property in the `js_reverse.apps.JsReverseConfig` _AppConfig_ class. This makes it less likely that you have any other variable with the same name in the global scope of your project `settings.py`.
 
 The values shown above are the default one:
 * `ALL_NAMES` is the wildcard which allows to select and include all the named views inside a particular namespace. It is very unlikely that you will have a view named as the default value, but still I thought that it could worth give the chance to change it
