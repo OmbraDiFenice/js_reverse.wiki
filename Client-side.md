@@ -44,7 +44,7 @@ The following rules apply for the `Url.reverse()` function:
 
 Note that the _article_ pattern allow the month not to have the leading 0; if that wasn't the case we had to set the javascript variable for the month to the string `'05'` instead of the integer `05`. That's because when the integer is converted to string it doesn't retain any leading zero.
 
-Note also that if the url contains a `N` positional parameters the initializing array __must__ contain at least `N` elements. Similarly, if the url contains `M` named parameters, the corresponding initializing object __must__ contain the bindings for __all__ `M` parameters. It doesn't matter if there are more, but if they're not enough the url couldn't be properly initialized and a javascript error will be thrown.
+Note also that if the url contains a `N` positional parameters the initializing array __must__ contain at least `N` elements. Similarly, if the url contains `M` named parameters, the corresponding initializing object __must__ contain the bindings for __all__ `M` parameters. It doesn't matter if there are more, but if they're not enough the url cannot be properly initialized and a javascript error is thrown.
 
 ### `Url` javascript object
 If you ever need them, the `Url` object provides these members:
