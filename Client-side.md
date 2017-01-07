@@ -40,7 +40,7 @@ The following rules apply for the `Url.reverse()` function:
 * The first argument is the name of the view we want to get the url of, with its namespace if any
 * Positional parameters can be initialized, if any, passing an array with the values in the order they appear in the url
 * Named parameters can be initialized, if any, passing an object that maps each name to its value
-* If in the url there are both positional and named parameters, the second argument has to be the array of the value for the positional ones and the third argument the object for the named ones
+* If the url contains both positional and named parameters, the second argument has to be the array of the value for the positional ones and the third argument the object for the named ones
 
 Note that the _article_ pattern allow the month not to have the leading 0; if that wasn't the case we had to set the javascript variable for the month to the string `'05'` instead of the integer `05`. That's because when the integer is converted to string it doesn't retain any leading zero.
 
