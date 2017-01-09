@@ -1,6 +1,19 @@
 To be able to use the reverse functionality on the client side, some javascript code is generated and imported in your pages. Once you've done this, you will be able to get the urls you defined in any of your urls.py file through their name.
 
-The generated js code consists in a gloabl object, by default named `Url`, which provides the `reverse()` method. Let's say you have this situation:
+The generated js code consists in a gloabl object, by default named `Url`, which provides the `reverse()` method.
+
+## `reverse()` signature
+    function reverse(view_name, args, kwargs)
+where the second and third argument are named after classical python arguments.
+* `view_name` (**mandatory**) is the (namespaced) name of the view. Must be a string
+* `args` (**optional**, see note) if specified, must be an array of values to be associated to the positional arguments of the url pattern, if any
+* `kwargs` (**optional**, see note) if specified, must be an object where the labels correspond to named argument in the pattern, and the values are the values that will be assigned to that pattern parameter
+
+### Note
+If the url contains a `N` positional parameters the initializing array __must__ contain at least `N` elements. Similarly, if the url contains `M` named parameters, the corresponding initializing object __must__ contain the bindings for __all__ `M` parameters. It doesn't matter if there are more, but if they're not enough the url cannot be properly initialized and a javascript error is thrown.
+
+## Example
+Let's say you have this situation:
 ```python
 # root urls.py
 urlpatterns = [
@@ -43,8 +56,6 @@ The following rules apply for the `Url.reverse()` function:
 * If the url contains both positional and named parameters, the second argument has to be the array of the value for the positional ones and the third argument the object for the named ones
 
 Note that the _article_ pattern allow the month not to have the leading 0; if that wasn't the case we had to set the javascript variable for the month to the string `'05'` instead of the integer `05`. That's because when the integer is converted to string it doesn't retain any leading zero.
-
-Note also that if the url contains a `N` positional parameters the initializing array __must__ contain at least `N` elements. Similarly, if the url contains `M` named parameters, the corresponding initializing object __must__ contain the bindings for __all__ `M` parameters. It doesn't matter if there are more, but if they're not enough the url cannot be properly initialized and a javascript error is thrown.
 
 ### `Url` javascript object
 If you ever need them, the `Url` object provides these members:
