@@ -40,8 +40,10 @@ console.log(Url.reverse('nsapp:article', [10], {year:2016, month: 5})); // Uncau
 ```
 
 Even better, you can use the `*` wildcard to specify __all__ the views inside a namespace. This has 2 benefits:
+
 1. it can significantly reduce the number of names to provide as argument to the template tag, useful if you're building a template for a specific app which, in theory, makes use of just one - or very few - namespaces
 2. it can speed up a bit the server-side recursive visit of the urls tree, as any branch of unspecified namespace is trimmed off
+
 ```html
 <head>
 ...
@@ -58,7 +60,7 @@ console.log(Url.reverse('nsapp:article', [10], {year:2016, month: 5})); // '/ns_
 Of course you can mix the wildcard and regular view names. If a name is specified more than once (either explicitly or implicitly using the wildcard), the corresponding pattern will be included only once.
 
 The basic `{% js_reverse %}` form of the template tag is equivalent to `{% js_reverse '*' %}`.
-You can't include all views that don't have a namespace, i.e. you __cannot__ do this: `{% js_reverse '.:*' %}` or `{% js_reverse 'None:*' %}` or anything on the lines.
+You can't include all views that don't have a namespace using the wildcard, i.e. you __cannot__ do this: `{% js_reverse '.:*' %}` or `{% js_reverse 'None:*' %}` or anything on the lines. To include those views use their name explicitly.
 
 ## Method 2: generated static file
 This method is the same I found in various other app like this. You use the included django-admin command `js_reverse_dump` to create a plain old javascript file which can then be included in your html as usual.
