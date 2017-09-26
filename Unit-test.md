@@ -16,7 +16,7 @@ import js_reverse.views
 urlpatterns = [ url(r'^', include('js_reverse.tests.urls')), ]
 ```
 
-Then you can check the test results by opening the root url of your server (e.g. if you're firing the test server using `./manage runserver` you will need to visit `http://localhost` in your browser). Note that this will temporairly make any other application pointed by your root `urls.py` file unaviable.
+Then you can check the test results by opening the root url of your server (e.g. if you're firing the test server using `./manage runserver` you will need to visit `http://localhost` in your browser). Note that this will temporairly make any other application pointed by your root `urls.py` file unaviable. When you're done testing just remove the lines above to restore your previous configuration.
 
 ### Note about the client side test
 The client side test makes use of the [QUnit](http://qunitjs.com/) library made available from the site itself. Therefore you will need a working internet connection for this to work.
